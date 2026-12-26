@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Xcode build files
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# Compiled files
+*.o
+*.a
+*.dylib
+*.app
